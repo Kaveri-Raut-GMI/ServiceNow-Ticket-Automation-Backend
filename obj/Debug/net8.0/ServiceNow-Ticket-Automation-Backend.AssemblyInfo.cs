@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ServiceNow-Ticket-Automation-Backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfc86a5edf9cb64f10591219ed4c8e6c85739cf4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ServiceNow-Ticket-Automation-Backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ServiceNow-Ticket-Automation-Backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
